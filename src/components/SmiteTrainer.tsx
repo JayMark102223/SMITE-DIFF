@@ -63,8 +63,8 @@ export function SmiteTrainer({ onBack }: SmiteTrainerProps) {
   const smiteDmg = smiteTier.damage
 
   return (
-    <div className="trainer smite-trainer">
-      <div className="trainer-top">
+    <div className="trainer smite-trainer w-full">
+      <div className="trainer-top flex-col gap-2 sm:flex-row sm:gap-0">
         <button type="button" className="btn btn--ghost back-btn" onClick={onBack}>
           ← Back
         </button>
@@ -74,10 +74,10 @@ export function SmiteTrainer({ onBack }: SmiteTrainerProps) {
         </div>
       </div>
 
-      <div className="trainer-config">
-        <div className="config-group">
+      <div className="trainer-config w-full">
+        <div className="config-group w-full sm:w-auto">
           <label>Objective</label>
-          <div className="objective-tabs">
+          <div className="objective-tabs grid grid-cols-2 sm:flex">
             {(Object.keys(OBJECTIVES) as ObjectiveId[]).map((id) => (
               <button
                 key={id}
@@ -92,9 +92,9 @@ export function SmiteTrainer({ onBack }: SmiteTrainerProps) {
             ))}
           </div>
         </div>
-        <div className="config-group">
+        <div className="config-group w-full sm:w-auto">
           <label>Smite Tier</label>
-          <div className="toggle-row">
+          <div className="toggle-row grid grid-cols-1 sm:flex">
             {SMITE_TIERS.map((tier) => (
               <button
                 key={tier.tier}

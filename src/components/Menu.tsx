@@ -24,8 +24,8 @@ const MODE_ART: Record<GameMode, ObjectiveId | null> = {
 
 export function Menu({ onSelectMode }: MenuProps) {
   return (
-    <div className="menu">
-      <header className="menu-header">
+    <div className="menu mx-auto w-full max-w-7xl">
+      <header className="menu-header px-2 sm:px-4">
         <div className="menu-hero-art" aria-hidden>
           <ObjectiveIcon id="dragon" size="hero" className="menu-hero-dragon" />
           <ObjectiveIcon id="baron" size="hero" className="menu-hero-baron" />
@@ -37,7 +37,7 @@ export function Menu({ onSelectMode }: MenuProps) {
         </p>
       </header>
 
-      <div className="mode-grid">
+      <div className="mode-grid grid grid-cols-1 gap-4 md:gap-5 xl:grid-cols-3">
         {MODES.map((mode) => {
           const artId = MODE_ART[mode.id]
           return (
@@ -61,10 +61,10 @@ export function Menu({ onSelectMode }: MenuProps) {
         })}
       </div>
 
-      <footer className="menu-footer">
+      <footer className="menu-footer px-1 sm:px-0">
         <div className="timing-ref">
           <h3>Quick Reference</h3>
-          <div className="timing-grid">
+          <div className="timing-grid grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
             {TIMING_OBJECTIVES.map((id) => (
               <div key={id} className="timing-item">
                 <div className="timing-item-header">

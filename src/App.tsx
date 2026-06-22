@@ -12,10 +12,10 @@ function App() {
 
   return (
     <div
-      className="app-shell"
+      className="app-shell min-h-screen"
       style={{ '--bg-image': `url(${ASSETS.background})` } as CSSProperties}
     >
-      <div className={`app app--${mode}`}>
+      <div className={`app app--${mode} w-full`}>
         {mode === 'menu' && <Menu onSelectMode={setMode} />}
         {mode === 'smite' && <SmiteTrainer onBack={() => setMode('menu')} />}
         {mode === 'quiz' && <TimerQuiz onBack={() => setMode('menu')} />}
