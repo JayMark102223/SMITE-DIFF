@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="slotBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a1f3d"/>
+      <stop offset="100%" stop-color="#120a1c"/>
+    </linearGradient>
+    <linearGradient id="fist" x1="30" y1="20" x2="100" y2="110">
+      <stop offset="0%" stop-color="#8b3a62"/>
+      <stop offset="45%" stop-color="#5c1f44"/>
+      <stop offset="100%" stop-color="#3a1230"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="20" y1="10" x2="110" y2="118">
+      <stop offset="0%" stop-color="#fff6b3"/>
+      <stop offset="35%" stop-color="#ffd54a"/>
+      <stop offset="100%" stop-color="#ff9f1a"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Spell slot background -->
+  <rect x="2" y="2" width="124" height="124" rx="10" fill="url(#slotBg)" stroke="#4a3568" stroke-width="2"/>
+  <rect x="6" y="6" width="116" height="116" rx="8" fill="#0d0814" stroke="#2a1f3d" stroke-width="1"/>
+
+  <!-- Fist -->
+  <path fill="url(#fist)" d="M78 18c8 2 14 8 16 16l3 18 8-2c6-1 11 3 12 9l4 24c1 7-3 13-10 15l-8 2 2 10c1 6-3 11-9 12l-34 6c-8 1-15-4-17-12l-8-36c-2-9 4-18 13-20l8-2-1-8c-1-7 5-13 12-14l14-2z"/>
+  <path fill="#c96b93" opacity="0.55" d="M72 28c5 1 9 5 10 10l2 12 6-1c4-1 7 2 8 6l3 16c1 4-2 8-6 9l-5 1 1 7c1 4-2 7-6 8l-22 4c-5 1-10-2-11-7l-5-24c-1-6 3-11 9-12l5-1-1-5c0-4 3-8 8-9l9-1z"/>
+
+  <!-- Lightning bolt -->
+  <path fill="url(#bolt)" filter="url(#glow)" d="M92 8 58 68h18L36 120l28-58H46L92 8z"/>
+</svg>

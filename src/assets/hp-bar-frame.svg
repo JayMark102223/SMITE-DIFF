@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 88" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="frameTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a5568"/>
+      <stop offset="100%" stop-color="#1a202c"/>
+    </linearGradient>
+    <linearGradient id="frameBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="goldEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b4f1d"/>
+      <stop offset="15%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#f5e6a8"/>
+      <stop offset="85%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#6b4f1d"/>
+    </linearGradient>
+    <linearGradient id="trackBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1419"/>
+      <stop offset="100%" stop-color="#05080c"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer gold trim -->
+  <rect x="2" y="10" width="916" height="68" rx="6" fill="url(#goldEdge)" opacity="0.95"/>
+  <!-- Top bevel -->
+  <rect x="6" y="14" width="908" height="8" rx="3" fill="url(#frameTop)" opacity="0.9"/>
+  <!-- Main frame body -->
+  <rect x="6" y="22" width="908" height="52" rx="4" fill="url(#frameBottom)" stroke="#2d3748" stroke-width="1"/>
+  <!-- Inner track cutout (transparent area for HP fill - shown as dark inset) -->
+  <rect x="18" y="30" width="884" height="36" rx="3" fill="url(#trackBg)" stroke="#1f2937" stroke-width="1"/>
+  <!-- Corner accents -->
+  <path d="M18 30 L28 30 L28 34 L22 34 L22 40 L18 40 Z" fill="#c9a227" opacity="0.7"/>
+  <path d="M902 30 L892 30 L892 34 L898 34 L898 40 L902 40 Z" fill="#c9a227" opacity="0.7"/>
+  <path d="M18 66 L28 66 L28 62 L22 62 L22 56 L18 56 Z" fill="#c9a227" opacity="0.7"/>
+  <path d="M902 66 L892 66 L892 62 L898 62 L898 56 L902 56 Z" fill="#c9a227" opacity="0.7"/>
+  <!-- Center crown marker -->
+  <path d="M460 6 L468 18 L452 18 Z" fill="#d4af37" filter="url(#glow)"/>
+  <rect x="458" y="18" width="4" height="6" fill="#b8860b"/>
+  <!-- Side ticks -->
+  <rect x="120" y="24" width="2" height="4" fill="#4a5568"/>
+  <rect x="240" y="24" width="2" height="4" fill="#4a5568"/>
+  <rect x="360" y="24" width="2" height="4" fill="#4a5568"/>
+  <rect x="480" y="24" width="2" height="4" fill="#4a5568"/>
+  <rect x="600" y="24" width="2" height="4" fill="#4a5568"/>
+  <rect x="720" y="24" width="2" height="4" fill="#4a5568"/>
+  <rect x="840" y="24" width="2" height="4" fill="#4a5568"/>
+</svg>
